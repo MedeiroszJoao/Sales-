@@ -35,3 +35,7 @@ Read [study/README.md](study/README.md) for primary-document extraction cards an
 ## Advanced evidence retrieval
 
 For substantial decisions, consult the [structured evidence index](study/evidence-index.json) and [advanced evidence cards](study/2026-12-12-advanced-evidence.md). Then apply the [commercial playbook](study/2026-12-12-commercial-playbook.md) and [claims audit](study/2026-12-12-claims-audit.md). Source IDs B01–B22 supplement A01–A07 and S01–S20; they are not independent studies in every case.
+
+## Applied fieldbook — third pass
+
+Use the [commercial fieldbook](fieldbook/README.md) for source-level protocols, worked economics, review coding, substitution analysis, writing, negotiation, ethical intelligence and 20 fictional decision cases. C01–C17 are separate retrieval records, not necessarily independent empirical studies. Do not claim source coverage or mastery beyond the documented access level. For significant commercial recommendations, test the applicable counterexamples before delivery.

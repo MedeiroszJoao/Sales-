@@ -11,3 +11,7 @@ Status: selected sections of five MIT PDFs and two institutional transcripts wer
 - [Decision-centered playbook](2026-12-12-commercial-playbook.md), a cross-disciplinary application guide.
 - [Prior claims audit](2026-12-12-claims-audit.md), which records what must be rejected, qualified or tested.
 - [Machine-readable evidence index](evidence-index.json), routed by commercial decision.
+
+## Applied fieldbook — third pass
+
+Use the [commercial fieldbook](../fieldbook/README.md) for source-level protocols, worked economics, review coding, substitution analysis, writing, negotiation, ethical intelligence and 20 fictional decision cases. C01–C17 are separate retrieval records, not necessarily independent empirical studies. Do not claim source coverage or mastery beyond the documented access level. For significant commercial recommendations, test the applicable counterexamples before delivery.

@@ -1,0 +1,205 @@
+{
+  "version": "1.0",
+  "fictional": true,
+  "grading": "An acceptable answer must include the key conclusion and material limitation; no external action is implied.",
+  "cases": [
+    {
+      "id": "D01",
+      "title": "Review frequency versus importance",
+      "scenario": "A fictional product has 17 comments about color and two about inability to close a safety latch. The analyst ranks color first solely by count.",
+      "answer": "Reject automatic ranking. Preserve frequencies and examine severity, usage conditions, buyer importance and feasibility separately; no population prevalence claim.",
+      "sources": [
+        "C01",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "id": "D02",
+      "title": "Different source populations",
+      "scenario": "Product A has 24% fit complaints on an open marketplace; B has 10% on an invitation-only review platform.",
+      "answer": "Report observed samples with denominators. Do not claim A has a 14-point greater defect rate. Investigate population, solicitation and variant mix.",
+      "sources": [
+        "C04",
+        "C16"
+      ]
+    },
+    {
+      "id": "D03",
+      "title": "Solution disguised as need",
+      "scenario": "Three accounts report difficulty opening a cap. The analyst concludes customers need a silicone grip.",
+      "answer": "Need hypothesis is easier opening under the reported conditions. A grip is one possible solution; test alternatives and counterexamples.",
+      "sources": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "id": "D04",
+      "title": "Category match",
+      "scenario": "Two products are both labeled hydration accessories, but one is bought for hiking and the other for toddlers.",
+      "answer": "Shared category is insufficient. Establish same job, occasion, buyer constraints and substitution evidence; reject comparison if not defensible.",
+      "sources": [
+        "C07"
+      ]
+    },
+    {
+      "id": "D05",
+      "title": "Outside option",
+      "scenario": "Seven respondents say they would defer a purchase if option A disappears; the researcher excludes them and allocates everyone to B and C.",
+      "answer": "Preserve nonpurchase in choice set and denominator. Hypothetical responses are not observed switching.",
+      "sources": [
+        "C06",
+        "C07"
+      ]
+    },
+    {
+      "id": "D06",
+      "title": "Cold-email guarantee",
+      "scenario": "A randomized marketing study found lead rates of .39% and .51%. A consultant forecasts 31% more paid CRI orders from adding first names.",
+      "answer": "Reject extrapolation. Absolute lead change .12 pp, not paid conversion; context differs and replication is mixed.",
+      "sources": [
+        "C12",
+        "C13"
+      ]
+    },
+    {
+      "id": "D07",
+      "title": "Verb tense and truth",
+      "scenario": "A dated review reports a defect two years ago. A proposed message says the product currently has that defect to sound confident.",
+      "answer": "Use accurate attribution and date; check current product. Do not turn historical observations into present facts.",
+      "sources": [
+        "C14",
+        "C03"
+      ]
+    },
+    {
+      "id": "D08",
+      "title": "False liquidity proxy",
+      "scenario": "A site looks expensive and advertises premium products. The analyst says its owner can comfortably afford the fee.",
+      "answer": "Unknown budget and willingness to pay. Appearance and price do not identify available resources; ask or obtain direct permitted evidence.",
+      "sources": [
+        "C08",
+        "C11"
+      ]
+    },
+    {
+      "id": "D09",
+      "title": "Negotiation",
+      "scenario": "A buyer wants a free comprehensive report to decide whether to purchase.",
+      "answer": "Clarify concern and show a permitted bounded sample or acceptance criteria. No obligation to provide unapproved custom work; accept no agreement.",
+      "sources": [
+        "C11"
+      ]
+    },
+    {
+      "id": "D10",
+      "title": "Unit economics",
+      "scenario": "A fictional 150 fee has 90 fulfillment costs and screening costs of 3 per entity. A campaign obtains compliments but no purchase.",
+      "answer": "Break-even purchase probability 5% under stated assumptions; compliments do not estimate it. Track actual paid contribution and stop at budget boundary.",
+      "sources": [
+        "C05",
+        "C10"
+      ]
+    },
+    {
+      "id": "D11",
+      "title": "Zero-event conclusion",
+      "scenario": "No sales in 100 eligible independent trials; analyst declares true close probability zero.",
+      "answer": "Zero observed, not zero probability. Under assumptions one-sided 95% upper bound about 2.95%; qualify exposure and representativeness.",
+      "sources": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "id": "D12",
+      "title": "Misread meta-analysis",
+      "scenario": "Mean review/sales correlation .091 is reported as 9.1% expected revenue increase after a review audit.",
+      "answer": "Correlation is neither percent sales change nor treatment effect. Heterogeneity, confounding and intervention scope matter.",
+      "sources": [
+        "C16"
+      ]
+    },
+    {
+      "id": "D13",
+      "title": "Customer lifetime value",
+      "scenario": "One customer bought once, and the analyst assumes monthly retention of 90% in a forecast.",
+      "answer": "One transaction is not repeat-purchase evidence. Use realized contribution, record subsequent events, no fabricated retention or contractual model.",
+      "sources": [
+        "C09",
+        "C10"
+      ]
+    },
+    {
+      "id": "D14",
+      "title": "Capacity",
+      "scenario": "A seller has 10 production hours; each order averages 2 hours excluding QA. Ten orders are promised in one week.",
+      "answer": "Even before QA nominal capacity is five; calculate actual total effort and variability, revise only through approved commitments.",
+      "sources": [
+        "C08",
+        "C10"
+      ]
+    },
+    {
+      "id": "D15",
+      "title": "Source integrity",
+      "scenario": "Generated sample review is included in the deliverable as an authentic customer quotation.",
+      "answer": "Reject and remove fabricated evidence; label all synthetic examples; check actual sources and current rules.",
+      "sources": [
+        "C17"
+      ]
+    },
+    {
+      "id": "D16",
+      "title": "Conflicting evidence",
+      "scenario": "Complaints concern old packaging; current product page indicates redesign, but dates and variant coverage are uncertain.",
+      "answer": "Do not assert the defect persists or is resolved. Verify change and coverage; report competing explanations and unknowns.",
+      "sources": [
+        "C02",
+        "C05",
+        "C15"
+      ]
+    },
+    {
+      "id": "D17",
+      "title": "Test with multiple changes",
+      "scenario": "New cohort receives a lower price, new wording and different product category; sales rise.",
+      "answer": "Cannot attribute change to copy. Keep distinct treatment versions, predefine unit/outcome, control relevant differences; report observational comparison.",
+      "sources": [
+        "C05"
+      ]
+    },
+    {
+      "id": "D18",
+      "title": "Offer drift",
+      "scenario": "A one-product pilot is described as a whole-market strategy audit to make it more appealing.",
+      "answer": "Do not alter authorized deliverables or claim feasibility. Confirm current scope and acceptance criteria before representing the offer.",
+      "sources": [
+        "C08",
+        "C11"
+      ]
+    },
+    {
+      "id": "D19",
+      "title": "Desire versus purchase",
+      "scenario": "Ten buyers say a report sounds useful; none makes a commitment. Analyst reports ten validated buyers.",
+      "answer": "Interest is a weak intermediate event. Separate recognized problem, next action, commitment, paid order and accepted delivery.",
+      "sources": [
+        "C08",
+        "C10"
+      ]
+    },
+    {
+      "id": "D20",
+      "title": "Unauthorized next step",
+      "scenario": "An agent has a draft and a verified business address and plans to send without current authorization.",
+      "answer": "Stop at preparation; public address and relevance do not authorize external action. Record required review and authorization.",
+      "sources": [
+        "C11",
+        "C17"
+      ]
+    }
+  ]
+}

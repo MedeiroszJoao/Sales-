@@ -18,3 +18,7 @@ Add a small, dated note with source URL, author, date, access level (full text, 
 For consequential commercial judgments, use [primary-material notes](knowledge/study/2026-12-12-primary-materials.md) and [decision drills](knowledge/study/decision-drills.md) to test for unsupported assumptions. Report completed work before proposing further steps; do not substitute a plan for requested execution.
 
 Use the advanced [evidence index](knowledge/study/evidence-index.json) for source-level retrieval, and cross-check the [prior claims audit](knowledge/study/2026-12-12-claims-audit.md). Do not equate a reviewed syllabus, abstract, or selected lecture section with completing a course. Verify the original source if a claim depends on an exact effect, population or method.
+
+## Applied fieldbook — third pass
+
+Use the [commercial fieldbook](knowledge/fieldbook/README.md) for source-level protocols, worked economics, review coding, substitution analysis, writing, negotiation, ethical intelligence and 20 fictional decision cases. C01–C17 are separate retrieval records, not necessarily independent empirical studies. Do not claim source coverage or mastery beyond the documented access level. For significant commercial recommendations, test the applicable counterexamples before delivery.
