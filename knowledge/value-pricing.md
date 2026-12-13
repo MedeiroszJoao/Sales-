@@ -24,3 +24,6 @@ For one-off sale: expected contribution per contacted account = p_paid × expect
 Illustrative only: P=$150, order contribution before acquisition=$100, p_paid=0.5%, other acquisition cost=$0.05, labor=$20/h → budget for acquisition labor = ($0.50-$0.05)/20 h = 1.35 min/account. At 0.1%, 0.15 min; if nonlabor cost exceeds expected contribution, no positive time budget. These are conditional computations, not benchmarks.
 
 Optimize net contribution per bottleneck hour, not raw lead count. Reuse lawful cluster research with independent account-level validation; measure incremental time and quality. No new tooling spend without approval.
+
+## Advanced cross-check
+B01–B05, B12, B19–B21 in [advanced evidence](study/2026-12-12-advanced-evidence.md) separate perceived value, customer value, seller contribution and affordability. A price cue is not credible evidence of quality; no universal price-ending or discount rule. Set a reservation value before any concession; never add unverified benefits to EVC.

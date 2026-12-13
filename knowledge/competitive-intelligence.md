@@ -24,3 +24,6 @@ Synthetic example: multiple eligible reviews of a rival report confusing renewal
 
 ## C7 — Deliverable QA
 One decision, defined competitors, scope and date, source trace, review denominator, caveats, positive and negative evidence, opportunity hypotheses, feasible prioritized actions, validation metric, limitations. Avoid unsupported superiority claims or cherry-picking. Present facts and inferences in separate fields. Keep client-specific work in an authorized private store.
+
+## Advanced cross-check
+B13–B15 in [advanced evidence](study/2026-12-12-advanced-evidence.md) support an iterative, decision-centered CI process and show important limits of review representativeness and substitution inference. Apply the [competing-explanations exercise](study/2026-12-12-commercial-playbook.md) before interpreting a review theme as a commercial opportunity.

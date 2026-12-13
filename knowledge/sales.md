@@ -27,3 +27,6 @@ Show source provenance, a concrete sample, clear boundaries, what is not include
 
 ## S7 — Operational reply classification
 Delivery failure, auto-reply, opt-out, negative human reply, neutral question, positive interest, qualified conversation, proposal, paid order, delivered, refund. Keep events and unique accounts distinct. Interest is not a sale. A positive reply should reveal what the buyer actually needs before an offer is expanded. Maintain separate identity, opportunity and contact/authorization checks.
+
+## Advanced cross-check
+Use B06–B12, B16–B18 in [advanced evidence](study/2026-12-12-advanced-evidence.md) for channel economics, founder-led learning, value-based selling and negotiation. Stage labels do not establish probabilities; broad buyer surveys do not establish our buyer's preferred channel. Optional expert clarification complements autonomy.

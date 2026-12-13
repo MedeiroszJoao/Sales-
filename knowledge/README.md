@@ -31,3 +31,7 @@ The existing commercial application describes a specific DTC pilot. A new SaaS, 
 ## Source-level study and applied practice
 
 Read [study/README.md](study/README.md) for primary-document extraction cards and counterexample-based decision drills. Use these to challenge recommendations before applying them to a business.
+
+## Advanced evidence retrieval
+
+For substantial decisions, consult the [structured evidence index](study/evidence-index.json) and [advanced evidence cards](study/2026-12-12-advanced-evidence.md). Then apply the [commercial playbook](study/2026-12-12-commercial-playbook.md) and [claims audit](study/2026-12-12-claims-audit.md). Source IDs B01–B22 supplement A01–A07 and S01–S20; they are not independent studies in every case.

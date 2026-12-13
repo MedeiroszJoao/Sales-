@@ -20,3 +20,6 @@ Empirical finding from a different population is a prior or mechanism, not a par
 
 ## R7 — Minimal private experiment schema
 account_id, offer_version, segment, source, qualification_state, evidence_ids, contact_authorization, sent_at, delivery_state, reply_class, qualified_at, paid_at, realized_price, refund, acquisition_minutes, delivery_minutes, variable_cost, outcome_observation_date. Store in an authorized private system, never this public repo. Aggregate only when permitted. Use synthetic examples for educational testing.
+
+## Advanced cross-check
+B06–B11 in [advanced evidence](study/2026-12-12-advanced-evidence.md) support matching sales effort to value and learning from real buyer feedback before scaling. Never copy illustrative enterprise deal probabilities into our forecasting model. Use actual outcome labels, exposure windows and uncertainty; budget exploratory effort explicitly.
