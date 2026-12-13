@@ -20,3 +20,7 @@ Selling a fixed-scope, evidence-based comparison of public customer reviews for 
 4. Do not claim that an insight will increase sales unless that outcome has been demonstrated.
 5. Treat buyer autonomy and truthful claims as constraints, not obstacles to overcome.
 6. Keep an explicit record of source, date, scope, and limitations.
+
+## AI knowledge base
+
+Start with [AGENTS.md](AGENTS.md) and the [retrieval index](knowledge/README.md). The knowledge base contains concise, source-linked concepts, worked decision procedures and evidence limits for sales, marketing, competitive intelligence, pricing and measurement. These are study notes, not claims of completing the referenced courses, and do not authorize changes to any commercial campaign.

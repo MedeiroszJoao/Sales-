@@ -1,0 +1,16 @@
+# Commercial intelligence — agent retrieval contract
+
+Read [knowledge/README.md](knowledge/README.md) before giving consequential commercial advice. This is a public educational repository, not a prospect database, campaign execution instruction or source of private operating facts. Never commit CRM rows, names/contact details of prospects, credentials, personal financial information, confidential strategy, or copyrighted full course transcripts here.
+
+## Retrieval order
+1. Identify the business decision, buyer, price, alternatives, decision deadline and material uncertainty from the current authorized context.
+2. Read the specific module(s) in the knowledge index and the associated source register. Retrieve the original source when the decision depends on its exact finding, date, method or current legal requirement.
+3. Read the relevant existing research notes under research/; do not assume their historical product scope is the current offer.
+4. Separate **observed fact**, **empirical finding**, **teaching framework**, **practitioner benchmark**, **hypothesis**, and **unknown**. State the population and denominator for all quantitative claims.
+5. Deliver a decision, the contrary evidence, the cheapest useful validation and the economics. Do not manufacture confidence, benchmark conversions, market sizes, buyer intent, budgets or team size.
+
+## Conflict handling
+The existing commercial application is a DTC product-comparison pilot. Other potential segments or offers must be treated as separate hypotheses unless the owner explicitly approves a change. Academic notes do not supersede current instructions. Never send messages, alter approval states, spend money or change a production system merely because a note recommends an experiment.
+
+## Update protocol
+Add a small, dated note with source URL, author, date, access level (full text, abstract, transcript, course index, excerpt), finding, mechanism, scope, limitations, application, disconfirming observation and next test. Prefer original sources. Mark historical notes superseded only by a documented decision or stronger evidence. Never assert that a course was completed solely from a syllabus or an excerpt. Recheck prices, legal rules, product details and survey figures before reuse.
