@@ -39,3 +39,7 @@ For substantial decisions, consult the [structured evidence index](study/evidenc
 ## Applied fieldbook — third pass
 
 Use the [commercial fieldbook](fieldbook/README.md) for source-level protocols, worked economics, review coding, substitution analysis, writing, negotiation, ethical intelligence and 20 fictional decision cases. C01–C17 are separate retrieval records, not necessarily independent empirical studies. Do not claim source coverage or mastery beyond the documented access level. For significant commercial recommendations, test the applicable counterexamples before delivery.
+
+## Vertical specialization
+
+Use the [advanced commercial judgment modules](advanced/README.md) for selection-bias sensitivity, mix reversals, value of information, break-even analysis, consultative selling, strategy/activities fit, marginal acquisition economics and an integrated capstone. These supplement the existing notes without changing offer terms. Verify material source claims and calculations; do not confuse synthetic examples with live data.

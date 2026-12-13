@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "reviewed": "2026-12-12",
+  "records": [
+    {
+      "id": "V01",
+      "institution": "HBS Institute for Strategy and Competitiveness",
+      "title": "Unique Value Proposition",
+      "url": "https://www.isc.hbs.edu/strategy/creating-a-successful-strategy/Pages/unique-value-proposition.aspx",
+      "tag": "T",
+      "access": "Institutional article, body",
+      "finding": "Target customer, need and relative price form a joint positioning decision.",
+      "limitation": "A position is not validated demand."
+    },
+    {
+      "id": "V02",
+      "institution": "HBS ISC",
+      "title": "Distinctive Value Chain",
+      "url": "https://www.isc.hbs.edu/strategy/creating-a-successful-strategy/Pages/distinctive-value-chain.aspx",
+      "tag": "T",
+      "access": "Institutional article, body",
+      "finding": "Activities must be configured differently to deliver distinctive value.",
+      "limitation": "No proof that a particular research workflow is unique."
+    },
+    {
+      "id": "V03",
+      "institution": "HBS ISC",
+      "title": "Making Strategic Trade-offs",
+      "url": "https://www.isc.hbs.edu/strategy/creating-a-successful-strategy/Pages/making-strategic-trade-offs.aspx",
+      "tag": "T",
+      "access": "Institutional article, body",
+      "finding": "A strategy chooses what not to do; a promise of low price and unlimited custom work may conflict.",
+      "limitation": "Historical IKEA illustration is not a microbusiness cost benchmark."
+    },
+    {
+      "id": "V04",
+      "institution": "MIT Sloan / Catherine Tucker",
+      "title": "15.818 Pricing to Segment Customers (2010)",
+      "url": "https://ocw.mit.edu/courses/15-818-pricing-spring-2010/24b2de274486a33ad373351ec961166f_MIT15_818S10_lec05.pdf",
+      "tag": "T",
+      "access": "PDF pp. 1–7 extracted; p.1 visually checked",
+      "finding": "Multiple prices require evidence of materially different valuations, feasible separation and costs of serving the variants.",
+      "limitation": "Historical legal discussion and illustrative tactics are not current legal advice; do not personalize prices by inferred personal traits."
+    },
+    {
+      "id": "V05",
+      "institution": "MIT Sloan / John Hauser",
+      "title": "15.810 Product Design and Customer Voice (2015)",
+      "url": "https://ocw.mit.edu/courses/15-810-marketing-management-analytics-frameworks-and-applications-fall-2015/a4b186a81ede8ef6dca7a3625f8cc6dd_MIT15_810F15_L8_ProdDesn.pdf",
+      "tag": "T",
+      "access": "PDF slides 21–30 extracted; slide 11 visually checked",
+      "finding": "Prioritize separately elicited needs and connect them to engineering actions, competitive perceptions and implementation feasibility.",
+      "limitation": "Case-specific importance measurements cannot be replaced by review mention counts."
+    },
+    {
+      "id": "V06",
+      "institution": "MIT Sloan / John Hauser",
+      "title": "15.810 Promotion (2015)",
+      "url": "https://ocw.mit.edu/courses/15-810-marketing-management-analytics-frameworks-and-applications-fall-2015/41f7a6d0ce269307c48ead010d8d621d_MIT15_810F15_L14_Promotion.pdf",
+      "tag": "T",
+      "access": "PDF slides 9–21, 34–36 extracted; slide 6 visually checked",
+      "finding": "Consideration, communication outcomes and conversion are different stages; experiments and marginal economics guide allocation.",
+      "limitation": "Historic campaign figures are not transferable cold outreach benchmarks."
+    },
+    {
+      "id": "V07",
+      "institution": "MIT Sloan / Arnoldo Hax",
+      "title": "15.902 Decommoditization of a Business, Capital One (2006)",
+      "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/3323cecfdfa44125180afc3593064110_capone.pdf",
+      "tag": "T",
+      "access": "Two-slide PDF; text available, screenshot failed",
+      "finding": "Experimentation can limit risk when changing a strategic system.",
+      "limitation": "Illustrative historical case; no independent causal estimate."
+    },
+    {
+      "id": "V08",
+      "institution": "MIT Sloan / Arnoldo Hax",
+      "title": "15.902 Competitive Positioning, Walmart triangle (2006)",
+      "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/abad4b705d2c449bf5f29064e78b142e_w_m_triangle.pdf",
+      "tag": "T",
+      "access": "One-slide PDF text and screenshot checked",
+      "finding": "Positioning connects operating activities, integration, access, and differentiation.",
+      "limitation": "Historic illustration, not evidence on a new service."
+    },
+    {
+      "id": "V09",
+      "institution": "Tuck / London Business School",
+      "title": "Vana & Lambrecht (2021), The Effect of Individual Online Reviews on Purchase Likelihood",
+      "url": "https://doi.org/10.1287/mksc.2020.1278",
+      "tag": "E",
+      "access": "Publisher abstract and metadata",
+      "finding": "Recency-driven movement in review positions helps study individual review effects; uncertainty-resolving reviews are particularly consequential in that setting.",
+      "limitation": "No transferable effect size on our clients, all platforms or outbound sales; full paper not reviewed."
+    },
+    {
+      "id": "V10",
+      "institution": "Chen, Li & Talluri",
+      "title": "Reviews and Self-Selection Bias with Operational Implications (2021)",
+      "url": "https://doi.org/10.1287/mnsc.2020.3892",
+      "tag": "T",
+      "access": "Publisher abstract and metadata; theoretical choice model",
+      "finding": "Selection on consumers' preferences can bias aggregate ratings upward under stated model assumptions, especially for niche products.",
+      "limitation": "Model result, not universal empirical bias direction or magnitude; full paper not reviewed."
+    },
+    {
+      "id": "V11",
+      "institution": "UCLA Anderson / USC Marshall",
+      "title": "He, Hollenbeck & Proserpio (2022), The Market for Fake Reviews",
+      "url": "https://doi.org/10.1287/mksc.2022.1353",
+      "tag": "E",
+      "access": "Publisher abstract and metadata",
+      "finding": "Observed Amazon review manipulation and policy variation show the importance of review integrity in that setting.",
+      "limitation": "No accusation against another brand based on unusual ratings; no reliable classifier or prevalence estimate extracted."
+    },
+    {
+      "id": "V12",
+      "institution": "Verbeke, Dietz & Verwaal",
+      "title": "Drivers of Sales Performance: A Contemporary Meta-Analysis (2011)",
+      "url": "https://doi.org/10.1007/s11747-010-0211-8",
+      "tag": "E",
+      "access": "Publisher open HTML, abstract, results and discussion",
+      "finding": "Selling knowledge and adaptive behavior are associated with performance; measurement and sales context moderate relationships.",
+      "limitation": "Historical studies (1982–2008); coefficients are not percentage gains or causal intervention estimates for AI outreach."
+    },
+    {
+      "id": "V13",
+      "institution": "Terho, Haas, Eggert & Ulaga",
+      "title": "Towards a Conceptualization of Value-Based Selling in Business Markets (2012)",
+      "url": "https://doi.org/10.1016/j.indmarman.2011.11.011",
+      "tag": "E/T",
+      "access": "Publisher abstract and university repository metadata; full paper not reviewed",
+      "finding": "Interview-derived framework links understanding business model, proposition design and value communication.",
+      "limitation": "Qualitative conceptualization, not proof of conversion effects."
+    },
+    {
+      "id": "V14",
+      "institution": "Harvard Law School Program on Negotiation",
+      "title": "How to Use MESOs in Business Negotiations",
+      "url": "https://www.pon.harvard.edu/daily/business-negotiations/how-to-use-mesos-in-business-negotiations/",
+      "tag": "T",
+      "access": "Search excerpt of institutional research discussion",
+      "finding": "Equivalent-value alternative packages may reveal counterpart preferences.",
+      "limitation": "Only a source excerpt; do not treat as an audited experimental effect or require several packages for simple orders."
+    },
+    {
+      "id": "V15",
+      "institution": "Stanford GSB",
+      "title": "Class Takeaways — The Fundamentals of Effective Selling",
+      "url": "https://www.gsb.stanford.edu/insights/class-takeaways-fundamentals-effective-selling",
+      "tag": "T",
+      "access": "Search-indexed transcript excerpt; direct access failed",
+      "finding": "Discovery and understanding a buyer's decision process are central to the teaching.",
+      "limitation": "Not a full transcript reading; no causal effectiveness claim."
+    }
+  ]
+}

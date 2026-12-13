@@ -23,3 +23,7 @@ Start with the commercial decision. Keep observed facts, hypotheses, empirical f
 - Outreach preparation: identity and business-context evidence, relevance claim, explicit uncertainty, honest ask, review and authorization. Never execute outreach from this repository alone.
 
 The original notes under research/ remain the historical source of the specific pilot. Do not silently expand its scope.
+
+## Vertical specialization
+
+Use the [advanced commercial judgment modules](../advanced/README.md) for selection-bias sensitivity, mix reversals, value of information, break-even analysis, consultative selling, strategy/activities fit, marginal acquisition economics and an integrated capstone. These supplement the existing notes without changing offer terms. Verify material source claims and calculations; do not confuse synthetic examples with live data.

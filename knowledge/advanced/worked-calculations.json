@@ -1,0 +1,17 @@
+{
+  "fictional": true,
+  "validated_by": "Direct arithmetic recalculation during authoring; no runtime sales model.",
+  "results": {
+    "selection_k2": 0.13636363636363635,
+    "selection_khalf": 0.3870967741935484,
+    "mixA": 0.25,
+    "mixB": 0.325,
+    "priorEV": 40,
+    "signalEV": 116,
+    "evsi": 76,
+    "evpi": 140,
+    "delta": 0.003,
+    "breakEven": 0.021,
+    "breakEvenCheap": 0.011666666666666667
+  }
+}
