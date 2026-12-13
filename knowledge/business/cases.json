@@ -1,0 +1,167 @@
+{
+  "version": "1.0",
+  "fictional": true,
+  "cases": [
+    {
+      "id": "BIZ01",
+      "title": "Buyer roles",
+      "scenario": "A founder owns the company, but a partner manages the purchasing budget. The lead is marked purchase-authorized because the founder replied.",
+      "answer": "Identify decision and budget authority; reply is neither approval nor payment. Verify minimal necessary information.",
+      "sources": [
+        "G01"
+      ]
+    },
+    {
+      "id": "BIZ02",
+      "title": "Model drift",
+      "scenario": "A fixed-scope internal service is described as a subscription in a growth forecast because customers may return.",
+      "answer": "Do not create recurring revenue from hypothetical repeat orders. Keep transaction type, actual receipts and repeat observations distinct.",
+      "sources": [
+        "G03",
+        "G08",
+        "G10"
+      ]
+    },
+    {
+      "id": "BIZ03",
+      "title": "Source versus channel",
+      "scenario": "A directory yields 1000 company URLs. The analyst calls it a profitable acquisition channel.",
+      "answer": "Directory discovery is not exposure or acquisition. Determine verified eligibility, legitimate reach, actual orders and costs.",
+      "sources": [
+        "G01",
+        "G04",
+        "G06"
+      ]
+    },
+    {
+      "id": "BIZ04",
+      "title": "Reusable asset",
+      "scenario": "Direct prep costs $2 per entity; reusable asset costs $120 plus $.50 per entity. At what N do prep costs match?",
+      "answer": "2N=120+.5N, N=80. Compare conversion and staleness before claiming profit superiority.",
+      "sources": [
+        "G04",
+        "G17"
+      ]
+    },
+    {
+      "id": "BIZ05",
+      "title": "Failed work",
+      "scenario": "$350 acquisition expense, five initially paid customers, one fully refunded; four net payments at $150, $240 total fulfillment/fees.",
+      "answer": "Initial CAC $70; cost per retained paid order $87.50; net realized contribution $600−240−350=$10.",
+      "sources": [
+        "G02",
+        "G05"
+      ]
+    },
+    {
+      "id": "BIZ06",
+      "title": "Maturity",
+      "scenario": "A spent $200 and eventually got 5 customers; B spent $400 and has 1 so far, later 4 total. Compare at end of week 2.",
+      "answer": "A mature CAC $40; B immature $400 observed, final $100 only once known. Calendar and cohort costs differ.",
+      "sources": [
+        "G02",
+        "G06"
+      ]
+    },
+    {
+      "id": "BIZ07",
+      "title": "No sales",
+      "scenario": "No customers purchased after $120 of authorized acquisition work. Dashboard shows zero CAC.",
+      "answer": "Undefined CAC per acquisition. Report spend and zero purchases, exposure and observation window; no made-up forecast.",
+      "sources": [
+        "G02",
+        "G14"
+      ]
+    },
+    {
+      "id": "BIZ08",
+      "title": "Attribution",
+      "scenario": "A 1000-account treatment yields 24 sales; a comparable randomized 1000-account control yields 14. Incremental cost $200; dashboard attributes 20 sales.",
+      "answer": "Point incremental customers 10, incremental CAC $20, attributed CAC $10. Difference uncertain (approx interval crosses zero).",
+      "sources": [
+        "G11",
+        "G13",
+        "G14"
+      ]
+    },
+    {
+      "id": "BIZ09",
+      "title": "Customer value",
+      "scenario": "A first order contributes $100, CAC $70. Seller assumes a $80 repeat at 25% probability six months later without data.",
+      "answer": "Realized first-order net $30. Repeat CLV unknown. A discounted scenario is not observed future value.",
+      "sources": [
+        "G08",
+        "G09",
+        "G10"
+      ]
+    },
+    {
+      "id": "BIZ10",
+      "title": "Channel quality",
+      "scenario": "One path gets ten customers with frequent refunds/rework; another gets six accepted low-cost orders.",
+      "answer": "Compare contribution, accepted customers and time, not raw customer count.",
+      "sources": [
+        "G08",
+        "G10"
+      ]
+    },
+    {
+      "id": "BIZ11",
+      "title": "Partner commission",
+      "scenario": "End price $150, direct fulfillment $50, partner coordination $10, desired net contribution $60.",
+      "answer": "Max commission $30 or 20% under assumptions; not evidence partner agrees or authority to pay.",
+      "sources": [
+        "G04",
+        "G06"
+      ]
+    },
+    {
+      "id": "BIZ12",
+      "title": "Referral claim",
+      "scenario": "German-bank referral customers were more valuable, so every B2B referral is predicted to have a 16% higher value.",
+      "answer": "Reject transfer. Observational population and economics differ; test actual referred customer contribution and incremental effect.",
+      "sources": [
+        "G12",
+        "G15"
+      ]
+    },
+    {
+      "id": "BIZ13",
+      "title": "Profit vs cash",
+      "scenario": "$1000 starting cash, $1500 earned receivables due next month, $1100 cash costs now.",
+      "answer": "Accrual contribution $400; cash shortfall $100. Cannot fund without changing authorized terms or resources.",
+      "sources": [
+        "G05"
+      ]
+    },
+    {
+      "id": "BIZ14",
+      "title": "Capacity",
+      "scenario": "35 hours available; 5 noncommercial, 10 acquisition, 4 QA reserve; 2 production hours/order.",
+      "answer": "16 production hours, nominal 8 orders. No guarantee of service level, adjust for variability.",
+      "sources": [
+        "G05",
+        "G17"
+      ]
+    },
+    {
+      "id": "BIZ15",
+      "title": "Technology distraction",
+      "scenario": "Software can generate thousands of additional candidates but the service has no confirmed paid demand.",
+      "answer": "Identify binding uncertainty; prioritize authorized buyer/transaction evidence over nonbinding engineering; don't change systems without approval.",
+      "sources": [
+        "G06",
+        "G16"
+      ]
+    },
+    {
+      "id": "BIZ16",
+      "title": "Contemporary course",
+      "scenario": "A 2026 course overview lists GTM at scale and the AI-native economy; an agent claims to have mastered the lectures.",
+      "answer": "Course overview establishes topics only. Read actual materials and label access; no course completion claim.",
+      "sources": [
+        "G18"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "fictional": true,
+  "method": "Recomputed using direct arithmetic during authoring; not a runtime commercial model.",
+  "checks": 19,
+  "passed": 19,
+  "results": {
+    "assetBreakEven": 80,
+    "initialCAC": 70,
+    "retainedCAC": 87.5,
+    "netContribution": 10,
+    "matureCAC_A": 40,
+    "matureCAC_B": 100,
+    "incrementalCustomers": 10,
+    "incrementalCAC": 20,
+    "attributedCAC": 10,
+    "incrementalNet": 400,
+    "difference": 0.01,
+    "standardError": 0.006101475231450178,
+    "ciLow": -0.0019588914536423484,
+    "ciHigh": 0.021958891453642347,
+    "discountedRepeat": 18.84090470508413,
+    "partnerMaxCommission": 0.2,
+    "endingCash": -100,
+    "accrualContribution": 400,
+    "prepaymentCash": 1400,
+    "capacity": 8,
+    "nominalWIP": 8
+  }
+}

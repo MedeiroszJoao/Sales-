@@ -15,3 +15,7 @@ Use the chapter that matches the decision and its counterexample. Examples and f
 
 ## Advanced learning standard
 An agent demonstrates competence by reconstructing the causal mechanism, calculating its implications, identifying counterevidence, and selecting a feasible action under uncertainty. A large source count or fluent framework explanation is not mastery. For a consequential recommendation, answer the applicable case question without reading the answer first, then check arithmetic and epistemic boundaries.
+
+## Business and customer acquisition specialization
+
+Use the [business and acquisition library](../business/README.md) for buyer decision maps, business-model fit, direct and indirect distribution, aligned acquisition costs, causal incrementality, one-off customer economics, partnerships, referral mechanisms, working capital and shared capacity. Diagnose the binding commercial constraint before prescribing a new channel or engineering task. Use the synthetic case laboratory to challenge false conclusions; distinguish actual paid orders and accepted delivery from activity metrics. No live strategy change or campaign authorization is implied.

@@ -43,3 +43,7 @@ Use the [commercial fieldbook](fieldbook/README.md) for source-level protocols, 
 ## Vertical specialization
 
 Use the [advanced commercial judgment modules](advanced/README.md) for selection-bias sensitivity, mix reversals, value of information, break-even analysis, consultative selling, strategy/activities fit, marginal acquisition economics and an integrated capstone. These supplement the existing notes without changing offer terms. Verify material source claims and calculations; do not confuse synthetic examples with live data.
+
+## Business and customer acquisition specialization
+
+Use the [business and acquisition library](business/README.md) for buyer decision maps, business-model fit, direct and indirect distribution, aligned acquisition costs, causal incrementality, one-off customer economics, partnerships, referral mechanisms, working capital and shared capacity. Diagnose the binding commercial constraint before prescribing a new channel or engineering task. Use the synthetic case laboratory to challenge false conclusions; distinguish actual paid orders and accepted delivery from activity metrics. No live strategy change or campaign authorization is implied.
