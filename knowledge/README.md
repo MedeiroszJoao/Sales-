@@ -27,3 +27,7 @@ MIT Sloan: 15.387 Entrepreneurial Sales; 15.818 Pricing; 15.810 Marketing Manage
 
 ## Historical vs current
 The existing commercial application describes a specific DTC pilot. A new SaaS, services or agency offer is a distinct experiment. Never silently combine eligibility gates, prices, deliverables, or market assumptions from different versions of an offer.
+
+## Source-level study and applied practice
+
+Read [study/README.md](study/README.md) for primary-document extraction cards and counterexample-based decision drills. Use these to challenge recommendations before applying them to a business.

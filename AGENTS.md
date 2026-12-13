@@ -14,3 +14,5 @@ The existing commercial application is a DTC product-comparison pilot. Other pot
 
 ## Update protocol
 Add a small, dated note with source URL, author, date, access level (full text, abstract, transcript, course index, excerpt), finding, mechanism, scope, limitations, application, disconfirming observation and next test. Prefer original sources. Mark historical notes superseded only by a documented decision or stronger evidence. Never assert that a course was completed solely from a syllabus or an excerpt. Recheck prices, legal rules, product details and survey figures before reuse.
+
+For consequential commercial judgments, use [primary-material notes](knowledge/study/2026-12-12-primary-materials.md) and [decision drills](knowledge/study/decision-drills.md) to test for unsupported assumptions. Report completed work before proposing further steps; do not substitute a plan for requested execution.
